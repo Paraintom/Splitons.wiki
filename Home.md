@@ -7,3 +7,4 @@ You have two way of sharing a project :
 ### Via The Share/Join a group button on the main page
 ![](http://i.imgsafe.org/bdf2911.png)
 ### Just sending the url to someone else
+Could it be simpler?
