@@ -1,0 +1,1 @@
+I would like to give a special thanks to [George Goodchild](https://github.com/GeorgeGoodchild) for his work on the graphic interface. Seriously that was what I call a pull request!
